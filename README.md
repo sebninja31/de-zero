@@ -11,6 +11,6 @@ Projet de Sébastien Bernede, à suivre sur TikTok et Instagram : « Seb de zér
 - Suivi du poids, du sommeil et des données de montre
 - Une appli prudente : elle ne prescrit pas
 
-Site : https://de-zero.dezero-beta.workers.dev/
+Site : https://de-zero.fr
 
 Le code de l'appli est privé.
